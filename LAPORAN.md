@@ -40,6 +40,7 @@ Perintah pertama digunakan untuk mengambil dependensi yang dibutuhkan proyek, se
 **Kendala**: 
 - menyesuaikan kode dengan struktur proyek awal, memahami perbedaan penerapan MVC dan MVVM, serta menghubungkan fitur filter dengan tampilan aplikasi.
 - sempat terjadi kesulitan saat menyimpan hasil keluaran terminal.
+
 **Solusi**:
 - melakukan penyesuaian kode pada bagian Controller, ViewModel, dan tampilan, serta memeriksa kembali setiap perubahan menggunakan flutter analyze dan flutter test. 
 - ternyata belum membuat folder, jadi diatasi dengan membuat folder terlebih dahulu.
@@ -87,7 +88,7 @@ Pengujian dilakukan menggunakan Flutter Test.
 | Smoke test | Lulus |
 
 Total terdapat 7 test yang berhasil dijalankan.
-[7](bukti/terminal/02-flutter-test.txt)
+[bukti](bukti/terminal/02-flutter-test.txt)
 
 
 ## 9. Eksperimen Regresi
