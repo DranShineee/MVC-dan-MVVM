@@ -27,17 +27,12 @@ Perintah pertama digunakan untuk mengambil dependensi yang dibutuhkan proyek, se
 
 ## 3. Bukti Tangkapan Layar (Running App)
 
-### 3.1 MVC
-**Filter mati**
-![MVC filter mati](bukti/01-mvc-filter-off.png)
-**Filter aktif**
-![MVC filter aktif](bukti/02-mvc-filter-on.png)
-
-### 3.2 MVVM
-**Filter mati**
-![MVVM filter mati](bukti/03-mvvm-filter-off.png)
-**Filter aktif**
-![MVVM filter aktif](bukti/04-mvvm-filter-on.png)
+| No. | Versi | Kondisi Filter | Bukti |
+|---|---|---|---|
+| 1 | MVC | Filter tidak aktif | ![MVC Filter Off](bukti/01-mvc-filter-off.png) |
+| 2 | MVC | Filter aktif | ![MVC Filter On](bukti/02-mvc-filter-on.png) |
+| 3 | MVVM | Filter tidak aktif | ![MVVM Filter Off](bukti/03-mvvm-filter-off.png) |
+| 4 | MVVM | Filter aktif | ![MVVM Filter On](bukti/04-mvvm-filter-on.png) |
 
 
 ## 4. Kendala Layout yang Dihadapi & Solusinya
